@@ -1,10 +1,10 @@
 
-with open("hello.txt", "w")as file:
-    file.write("Hi! I am a penguin and I am 1 year old")
+with open("hm.txt", "w")as file:
+    file.write("Hi! I am an alien and I love playing cricket")
 file.close()
 
 
-with open("hello.txt", "r")as file:
+with open("hm.txt", "r")as file:
   data = file.readlines()
   print("Words in this file are....")
   for line in data:
